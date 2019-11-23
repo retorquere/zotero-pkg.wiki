@@ -1,16 +1,16 @@
 Installing on Chrome OS
 
-# STEP 1: Allow Chrome OS to Install Linux
+## STEP 1: Allow Chrome OS to Install Linux
 
 1. On your Chromebook, open `Settings`, then click the hamburger menu at the upper left (looks like three horizontal lines).
 2. In the side menu that opens, click the `Linux (Beta)` option.
 3. Go through the process of installing Linux on your Chromebook.
 
-# STEP 2: Open Terminal
+## STEP 2: Open Terminal
 1. After Linux is installed on your Chromebook, you will notice a new app folder in your overflow menu (where all your app icons live) called `Linux apps`. Click on this folder and select `Terminal`.
 2. Wait for the Terminal app to open. This might take a few minutes the first time.
 
-# STEP 3: Install Zotero Standalone Using Terminal Commands
+## STEP 3: Install Zotero Standalone Using Terminal Commands
 
 Enter these commands in Terminal to install Zotero Standalone 5.0+:
 
