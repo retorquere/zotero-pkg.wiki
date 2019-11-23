@@ -1,3 +1,5 @@
+Installing on Chrome OS
+
 # STEP 1: Allow Chrome OS to Install Linux
 
 1. On your Chromebook, open `Settings`, then click the hamburger menu at the upper left (looks like three horizontal lines).
