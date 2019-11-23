@@ -22,6 +22,8 @@ sudo apt install zotero
 
 Once those finish, you can close the Terminal and go back to the `Linux apps` folder. You will now see an icon for Zotero, and clicking on it will open the app, as normal. You can then pin the app to your Chrome Launcher.
 
+#### Step 4: Connector
+
 To use Zotero Standalone with the Google Docs integration, you need to install a port forwarding app such as [Connection Forwarder](https://chrome.google.com/webstore/detail/connection-forwarder/ahaijnonphgkgnkbklchdhclailflinn), and set forwarding rule as following:
 
 ```
