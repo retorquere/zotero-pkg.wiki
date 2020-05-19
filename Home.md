@@ -1,6 +1,6 @@
 Installing on Chrome OS
 
-#### STEP 1: Allow Chrome OS to Install Linux
+#### STEP 1: Allow Chrome OS to Install Linux ('Crostini')
 
 1. On your Chromebook, open `Settings`, then click the hamburger menu at the upper left (looks like three horizontal lines).
 2. In the side menu that opens, click the `Linux (Beta)` option.
@@ -24,13 +24,17 @@ Once those finish, you can close the Terminal and go back to the `Linux apps` fo
 
 #### Step 4: Connector
 
-To use Zotero Standalone with the Google Docs integration, you need to install a port forwarding app such as [Connection Forwarder](https://chrome.google.com/webstore/detail/connection-forwarder/ahaijnonphgkgnkbklchdhclailflinn), and set forwarding rule as following:
+To use Zotero Standalone with the Google Docs integration, you need to install a port forwarding app such as [Connection Forwarder](https://chrome.google.com/webstore/detail/connection-forwarder/ahaijnonphgkgnkbklchdhclailflinn). Also, Linux/Crostini must not be running (so close the Zotero Standalone App). You then set a forwarding rule as follows:
 
 ```
-tcp
-source: 0.0.0.0 (anywhere) port 23119 (connection port from chrome)
-destination: 127.0.0.1(localhost) port 8080 (target port in crostini vm)
+Protocol: TCP
+Source: 127.0.0.1 (Localhost) port 23119 (Source Port, ie connection port from Chrome)
+Destination: 127.0.0.1(Localhost) port 8080 (Destination Port, ie target port in Linux/Crostini)
 ```
 
-and set the zotero http port to `8080` (default port `23119` will crash the os); this port is arbitrary but be careful not conflict with other Crostini ports, and must the same as the destination port. In Zotero:
+Within the Zotero Standalone App, set the Zotero http port to `8080`
 `Edit` -> `Preference` -> `Advanced` -> `Config Editor` -> `Accept` -> `extension.zotero.httpServer.port` -> double click and set to `8080`.
+
+If you have trouble entering the Port number using the keyboard, try copying and pasting it into there.
+
+Once you have done all these things, you should be good to go.
