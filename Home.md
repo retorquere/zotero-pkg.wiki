@@ -33,7 +33,7 @@ Destination: 127.0.0.1(Localhost) port 8080 (Destination Port, ie target port in
 ```
 
 Within the Zotero app, set the Zotero HTTP port to `8080`
-`Edit` -> `Preference` -> `Advanced` -> `Config Editor` -> `Accept` -> `extension.zotero.httpServer.port` -> double click and set to `8080`.
+`Edit` -> `Preference` -> `Advanced` -> `Config Editor` -> `Accept` -> `extensions.zotero.httpServer.port` -> double click and set to `8080`.
 
 If you have trouble entering the Port number using the keyboard, try copying and pasting it into there.
 
