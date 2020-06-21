@@ -7,7 +7,7 @@ Installing on Chrome OS
 3. Go through the process of installing Linux on your Chromebook.
 
 #### STEP 2: Open Terminal
-1. After Linux is installed on your Chromebook, you will notice a new app folder in your overflow menu (where all your app icons live) called `Linux apps`. Click on this folder and select `Terminal`.
+1. After Linux is installed on your Chromebook, you will notice a new app in your overflow menu (where all your app icons live) called `Terminal`.
 2. Wait for the Terminal app to open. This might take a few minutes the first time.
 
 #### STEP 3: Install Zotero Using Terminal Commands
@@ -20,7 +20,7 @@ sudo apt update
 sudo apt install zotero
 ```
 
-Once those finish, you can close the Terminal and go back to the `Linux apps` folder. You will now see an icon for Zotero, and clicking on it will open the app, as normal. You can then pin the app to your Chrome Launcher.
+Once those finish, you can close the Terminal and go back to your overflow (apps) menus. You will now see an icon for Zotero, and clicking on it will open the app, as normal. You can then pin the app to your Chrome Launcher.
 
 #### Step 4: Connector
 
