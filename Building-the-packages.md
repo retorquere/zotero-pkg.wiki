@@ -15,9 +15,17 @@ Expire-Date: 0
 EOF
 ```
 
-For Travis builds, you can do the following:
+for `CI` builds you can do the following:
 
 ```
 gpg --export-secret-keys dpkg > dpkg.priv.key
-travis encrypt-file dpkg.priv.key --add
+gpg -c dpkg.priv.key
 ```
+
+and then run
+
+```
+gpg --batch --passphrase "${{ secrets.PASSPHRASE }}" --decrypt dpkg.priv.key.gpg | gpg --import
+```
+
+before running the `release` script.
